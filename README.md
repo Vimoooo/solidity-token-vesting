@@ -7,7 +7,7 @@ interface IERC20 {
 }
 
 contract TokenVesting {
-    IERC20 public immutable ;
+    IERC20 public immutable token;
 
     struct Schedule {
         uint256 totalAmount;
